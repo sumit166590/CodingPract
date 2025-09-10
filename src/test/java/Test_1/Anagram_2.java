@@ -41,6 +41,8 @@ public class Anagram_2 {
 
 		}else {
 			System.out.println("not anagram");
+			System.out.println("not anagram");
+
 		}
 	}
 
